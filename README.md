@@ -68,6 +68,46 @@ npm run dev
 - `npm run build` — Build for production
 - `npm start` — Start production server
 
+## API Example Requests
+
+### 1. Login
+```bash
+curl -X POST http://localhost:3000/api/login \
+	-H "Content-Type: application/json" \
+	-d '{"email": "user@example.com", "password": "yourpassword"}'
+```
+
+### 2. Get Current User Profile
+```bash
+curl -X GET http://localhost:3000/api/me \
+	-H "Authorization: Bearer <your_jwt_token>"
+```
+
+### 3. Create User
+```bash
+curl -X POST http://localhost:3000/api/users \
+	-H "Authorization: Bearer <your_jwt_token>" \
+	-H "Content-Type: application/json" \
+	-d '{
+		"name": "New User",
+		"email": "newuser@example.com",
+		"password": "newpassword",
+		"roleId": 1
+	}'
+```
+
+### 4. Get All Users (Paginated)
+```bash
+curl -X GET "http://localhost:3000/api/users?page=1&pageSize=10" \
+	-H "Authorization: Bearer <your_jwt_token>"
+```
+
+### 5. Get All Roles
+```bash
+curl -X GET http://localhost:3000/api/roles \
+	-H "Authorization: Bearer <your_jwt_token>"
+```
+
 ## Useful Links
 - [Prisma Documentation](https://www.prisma.io/docs/)
 - [Express Documentation](https://expressjs.com/)
