@@ -1,0 +1,67 @@
+{
+
+  "EMAIL_ALREADY_EXISTS": {
+    "en": "Email already exists!"
+  },
+  "EMAIL_REQUIRED": {
+    "en": "Email is required!"
+  },
+  "HEADERS_MISSING": {
+    "en": "Please review the field details."
+  },
+  "INVALID_CREDENTIALS": {
+    "en": "The details you entered are incorrect. Please check and try again."
+  },
+  "INVALID_ROLE": {
+    "en": "Invalid role!"
+  },
+
+  "INVALID_AUTH_TOKEN": {
+    "en": "Your token has expired or is invalid."
+  },
+  "LOGGED_IN": {
+    "en": "User has been logged in successfully."
+  },
+  "USER_CREATED_SUCCESS": {
+    "en": "User created successfully."
+  },
+  "USER_PROFILE_FETCHED": {
+    "en": "User profile fetched successfully."
+  },
+  "USER_NOT_AVAILABLE": {
+    "en": "This user does not exist!"
+  },
+  "PASSWORD_REQUIRED": {
+    "en": "Kindly provide your password."
+  },
+  "PASSWORD_LENGTH": {
+    "en": "Password must be at least eight characters long."
+  },
+  "ROLE_REQUIRED": {
+    "en": "Kindly provide the role."
+  },
+  "USER_NOT_AVAILABLE": {
+    "en": "This user does not exist!"
+  },
+  "VALID_EMAIL": {
+    "en": "Invalid email address or format."
+  },
+  "WEAK_PASSWORD": {
+    "en": "Password must contain at least one letter, one number, and one special character."
+  },
+  "PAGE_REQUIRED": {
+    "en": "Page is required!"
+  },
+  "PAGE_SIZE_REQUIRED": {
+    "en": "Page size is required!"
+  },
+  "UNAUTHORIZED_ACCESS": {
+    "en": "Unauthorized access!"
+  },
+  "USER_FETCH_SUCCESS": {
+    "en": "User fetched successfully."
+  },
+  "LACK_OF_ACCESS": {
+    "en": "You do not have permission to access this resource."
+  }
+}
