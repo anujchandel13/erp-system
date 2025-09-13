@@ -39,13 +39,13 @@ JWT_EXPIRES_IN=1h
 ### 4. Set Up the Database
 It is recommended to use the npm scripts defined in `package.json` for database setup:
 
-- Run migrations:
-	```bash
-	npm run prisma:migrate
-	```
 - Generate Prisma client:
 	```bash
 	npm run prisma:generate
+	```
+- Run migrations:
+	```bash
+	npm run prisma:migrate
 	```
 - Deploy migrations (for production):
 	```bash
